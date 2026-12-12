@@ -11,8 +11,5 @@ edit video, animasi, dan produksi konten.
 - **drama-china-editor** — edit drama China orisinal landscape
   1920x1080 yang bergerak dan berbicara: gambar still AI dianimasikan
   terprogram, dubbing TTS Indonesia, subtitle bakar, teaser Shorts.
-- **burp-manual-testing** — pengujian keamanan web manual dengan
-  Burp Suite Community (Proxy + Repeater) untuk program resmi dalam
-  scope tertulis. Manual, rate rendah, PoC minimum.
 
 Lisensi: MIT.
